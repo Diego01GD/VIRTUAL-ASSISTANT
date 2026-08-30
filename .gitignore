@@ -1,0 +1,36 @@
+# Directorios de dependencias (se instalan con npm install y pip install en local)
+frontend/node_modules/
+backend/__pycache__/
+backend/.pytest_cache/
+backend/.venv/
+backend/env/
+backend/venv/
+ENV/
+env/
+venv/
+.venv/
+node_modules/
+
+# Directorios de compilación
+frontend/dist/
+frontend/build/
+.vite/
+
+# Variables de entorno y configuraciones locales (SE EVITAN EN EL REPO POR SEGURIDAD)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs de salida e ingestas locales
+backend/respuestas_*/
+respuestas_*/
+prueba_chunking.txt
+sfia_categorias.txt
+base_conocimiento_limpia.json
+*.log
